@@ -108,6 +108,11 @@
   .nf .btns a { display:inline-block; border:2px solid var(--accent); color:var(--accent); font-weight:600; padding:8px 14px; border-radius:10px; text-decoration:none; margin:6px 4px; }
   .nf .btns a.primary { background:var(--accent); color:var(--accent-ink); }
 .pm-loc{white-space:nowrap}
+
+    a.pm-btuff-company { display: inline-flex; align-items: center; gap: 0.28em; }
+    a.pm-btuff-company .btuff-logo { display: block; height: 0.475em; width: auto; }
+
+    a.pm-btuff-company picture { display: contents; }
 </style>
 </head>
 <body>
@@ -135,7 +140,7 @@
 
 <footer>
   <div class="wrap">
-    <p>&copy; 2026 Prep4Me. a B-Tuff Company · <a href="https://b-tuff.co">B-Tuff.co</a>. Available in the United States. <a href="/privacy.html">Privacy Policy</a></p>
+    <p>&copy; 2026 Prep4Me. <a href="https://plinymiller.com/" rel="noopener">Pliny Miller Design</a> · a <a class="pm-btuff-company" href="https://b-tuff.co/" rel="noopener" aria-label="B-Tuff Company"><picture><source srcset="/btuff-logo-white.svg" media="(prefers-color-scheme: dark)"><img class="btuff-logo" src="/btuff-logo-black.svg" alt="B-Tuff" width="69" height="8"></picture> company</a>. Available in the United States. <a href="/privacy.html">Privacy Policy</a></p>
     <p class="pm-loc">Shelburne, VT</p>
   </div>
 </footer>
