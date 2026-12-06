@@ -113,6 +113,12 @@
     a.pm-btuff-company .btuff-logo { display: block; height: 0.475em; width: auto; }
 
     a.pm-btuff-company picture { display: contents; }
+
+    a.pm-btuff-company + .copy, .copy { font: inherit; color: inherit; white-space: nowrap; }
+
+    html, body { height: auto; min-height: 100dvh; }
+    body { display: flex; flex-direction: column; }
+    main { flex: 1 0 auto; }
 </style>
 </head>
 <body>
@@ -140,7 +146,7 @@
 
 <footer>
   <div class="wrap">
-    <p>&copy; 2026 Prep4Me. <a href="https://plinymiller.com/" rel="noopener">Pliny Miller Design</a> · a <a class="pm-btuff-company" href="https://b-tuff.co/" rel="noopener" aria-label="B-Tuff Company"><picture><source srcset="/btuff-logo-white.svg" media="(prefers-color-scheme: dark)"><img class="btuff-logo" src="/btuff-logo-black.svg" alt="B-Tuff" width="69" height="8"></picture> company</a>. Available in the United States. <a href="/privacy.html">Privacy Policy</a></p>
+    <p><a href="https://plinymiller.com/" rel="noopener">Pliny Miller Design</a> · a <a class="pm-btuff-company" href="https://b-tuff.co/" rel="noopener" aria-label="B-Tuff Company"><picture><source srcset="/btuff-logo-white.svg" media="(prefers-color-scheme: dark)"><img class="btuff-logo" src="/btuff-logo-black.svg" alt="B-Tuff" width="69" height="8"></picture> company</a> &middot; <span class="copy">&copy; 2026 B-Tuff LLC</span>. Available in the United States. <a href="/privacy.html">Privacy Policy</a></p>
     <p class="pm-loc">Shelburne, VT</p>
   </div>
 </footer>
