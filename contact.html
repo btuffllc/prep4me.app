@@ -114,6 +114,17 @@
     html, body { height: auto; min-height: 100dvh; }
     body { display: flex; flex-direction: column; }
     main { flex: 1 0 auto; }
+
+  /* One-line footer (Brian, Dec 10 2026) */
+  footer { padding: 22px 0 24px; }
+  footer .foot-line { display: flex; justify-content: space-between; align-items: baseline; gap: 6px 32px; margin: 0; }
+  footer .foot-towns, footer .foot-credit { white-space: nowrap; }
+  footer .foot-line a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); }
+  footer .foot-line a:hover, footer .foot-line a:focus-visible { color: var(--accent); border-bottom-color: currentColor; }
+  footer .foot-legal { margin: 10px 0 0; font-size: 0.8rem; }
+  @media (max-width: 640px) {
+    footer .foot-line { flex-wrap: wrap; justify-content: center; text-align: center; }
+  }
 </style>
 <!--
   Google Analytics 4 is approved for this WEBSITE only (not the Prep4Me app).
@@ -216,8 +227,7 @@
 
 <footer>
   <div class="wrap">
-    <p><a href="https://plinymiller.com/" rel="noopener">Pliny Miller Design</a> · a <a class="pm-btuff-company" href="https://b-tuff.co/" rel="noopener" aria-label="B-Tuff Company"><picture><source srcset="/btuff-logo-white.svg" media="(prefers-color-scheme: dark)"><img class="btuff-logo" src="/btuff-logo-black.svg" alt="B-Tuff" width="69" height="8"></picture> company</a> &middot; <span class="copy">&copy; 2026 B-Tuff LLC</span>. Available in the United States. <a href="privacy.html">Privacy Policy</a></p>
-    <p class="pm-loc">Shelburne, VT</p>
+    <p class="foot-line"><span class="foot-towns"><a href="https://www.shelburnevt.org/" rel="noopener">Shelburne, VT</a> &middot; <a href="https://www.saranaclake.com/" rel="noopener">Saranac Lake, NY</a></span><span class="foot-credit">prep4me.app is a <a href="https://b-tuff.co/" rel="noopener">B-Tuff</a> company &middot; <span class="copy">&copy; 2026 B-Tuff LLC</span></span></p>
   </div>
 </footer>
 
