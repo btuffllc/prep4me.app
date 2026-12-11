@@ -130,6 +130,9 @@
   @media (max-width: 640px) {
     footer .foot-line { flex-wrap: wrap; justify-content: center; text-align: center; }
   }
+  nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+  nav a { margin-left: 0; white-space: nowrap; }
+  @media (max-width: 640px) { header.site nav { flex-basis: 100%; } }
 </style>
 </head>
 <body>
@@ -140,6 +143,7 @@
     <nav aria-label="Site">
       <a href="/#support">Support</a>
       <a href="/privacy.html">Privacy Policy</a>
+      <a href="/read-me-about-the-app.html">Read me about the app</a>
       <a href="/contact.html">Contact</a>
     </nav>
   </div>
